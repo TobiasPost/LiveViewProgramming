@@ -74,11 +74,11 @@ public class InstructionParser {
 
     // ---- Dispatcher ----
     private static void handleLine(BlockState state, String line, Downstream<? super Instruction> out) {
-        if (line.isBlank()) return;
         if (state.inBlock) {
             handleBlockContent(state, line, out);
             return;
         }
+        if (line.isBlank()) return;
 
         if (tryPipe(line, out)) return;
         if (tryRegister(line, out)) return;

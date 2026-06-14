@@ -5,8 +5,16 @@ void main() {
             Clear
             Markdown: # Wie nutze ich LVP?
             Markdown:
+            # Markdown mit Leerzeilen und Absätzen:
             Das neue LVP Protokoll bietet viele Möglichkeiten, um Textausgaben zu transformieren und
-            daraus mediale Darstellungen im Browser anzeigen zu lassen. Diese Demo soll einen Überblick über die Möglichkeiten geben, die LVP bietet. Hier sieht man wie statische Markdown Texte erstellt werden können, die dann im Browser angezeigt werden. Diese können einzeilig sein, oder auch mehrzeilig, wie hier. Wesentlich spannender ist aber die Möglichkeit, dynamische Inhalte zu erstellen, wie im folgenden Beispiel zu sehen ist.
+            daraus mediale Darstellungen im Browser anzeigen zu lassen. 
+            
+            Diese Demo soll einen Überblick über die Möglichkeiten geben, die LVP bietet. 
+            
+            Hier sieht man wie statische Markdown Texte erstellt werden können, die dann im Browser angezeigt werden. 
+            Diese können einzeilig sein, oder auch mehrzeilig, wie hier. 
+
+            Wesentlich spannender ist aber die Möglichkeit, dynamische Inhalte zu erstellen, wie im folgenden Beispiel zu sehen ist.
             ~~~
 
             Markdown:
